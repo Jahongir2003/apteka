@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ro'yxatdan O'tish - MedCare Pharmacy</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💊</span>
+                <h1>MedCare Pharmacy</h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Dorilarni qidirish...">
+                <button id="searchBtn">🔍</button>
+                <div class="search-suggestions"></div>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Bosh Sahifa</a></li>
+                <li><a href="about.html">Biz Haqida</a></li>
+                <li><a href="contact.html">Aloqa</a></li>
+                <li><a href="signin.html" class="btn-signin">Kirish</a></li>
+                <li><a href="signup.html" class="btn-signup active">Ro'yxatdan O'tish</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-card">
+                <h2>Yangi Akkaunt Yarating</h2>
+                <form class="auth-form" id="signupForm">
+                    <div class="form-group">
+                        <label for="fullname">To'liq Ism-Familya</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Ism Familya" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Manzili</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefon Raqami</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+998 (XX) XXX-XX-XX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Parol</label>
+                        <input type="password" id="password" name="password" placeholder="Parol yarating" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">Parolni Tasdiqlang</label>
+                        <input type="password" id="confirm-password" name="confirm-password" placeholder="Parolni qayta kiriting" required>
+                    </div>
+                    <label class="checkbox">
+                        <input type="checkbox" id="terms" required>
+                        <span>Shartlar va sharoitlarni qabul qilaman</span>
+                    </label>
+                    <button type="submit" class="btn btn-primary btn-block">Ro'yxatdan O'tish</button>
+                </form>
+                <div class="auth-footer">
+                    <p>Allaqachon akkauntingiz bormi? <a href="signin.html">Kirish</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MedCare Pharmacy</h3>
+                    <p>Sizning salomatligingiz - bizning vazifamiz</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Sahifalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh Sahifa</a></li>
+                        <li><a href="about.html">Biz Haqida</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ijtimoiy Tarmoqlar</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Telegram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MedCare Pharmacy. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/search.js"></script>
+</body>
+</html>

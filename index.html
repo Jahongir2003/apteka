@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedCare Pharmacy - Dorixona</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">💊</span>
+                <h1>MedCare Pharmacy</h1>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Dorilarni qidirish...">
+                <button id="searchBtn">🔍</button>
+                <div class="search-suggestions"></div>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Bosh Sahifa</a></li>
+                <li><a href="about.html">Biz Haqida</a></li>
+                <li><a href="contact.html">Aloqa</a></li>
+                <li><a href="signin.html" class="btn-signin">Kirish</a></li>
+                <li><a href="signup.html" class="btn-signup">Ro'yxatdan O'tish</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slides-container">
+            <div class="slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="slide-content">
+                    <h1>Sizning Salomatligingiz - Bizning Vazifamiz</h1>
+                    <p>Eng sifatli dorilar va markalardan sifatli xizmatlar bilan</p>
+                    <button class="btn-primary">Buyurtma Berish</button>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="slide-content">
+                    <h1>24/7 Xizmat Mavjud</h1>
+                    <p>Kunning har vaqtida biz sizning xizmatingizdamiz</p>
+                    <button class="btn-primary">Batafsil</button>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="slide-content">
+                    <h1>Tez Yetkazib Berish</h1>
+                    <p>Tashkent bo'ylab 30 daqiqada yetkazib beramiz</p>
+                    <button class="btn-primary">Batafsil</button>
+                </div>
+            </div>
+        </div>
+        <button class="slide-btn prev" onclick="changeSlide(-1)">❮</button>
+        <button class="slide-btn next" onclick="changeSlide(1)">❯</button>
+        <div class="slide-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Search Results Section -->
+    <section class="search-results" id="searchResultsSection" style="display: none;">
+        <div class="container">
+            <h2 id="searchResultsTitle">Qidiruv Natijalari</h2>
+            <div class="products-grid" id="searchResultsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Nima Uchun MedCare Pharmacy?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🏥</div>
+                    <h3>Sertifikatlangan Dorilar</h3>
+                    <p>Faqat rasm asosidagi, sertifikatlangan mahsulotlarni taqdim etamiz</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Tez Xizmat</h3>
+                    <p>Buyurtmalarni eng tezda qayta ishlash va yetkazib berish</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Ishonchli Narxlar</h3>
+                    <p>Bazarning eng raqobatbop narxlari bilan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚚</div>
+                    <h3>Bepul Yetkazib Berish</h3>
+                    <p>2000 so'mdan yuqori buyurtmalarda bepul yetkazib berish</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Top 10 Best Sellers -->
+    <section class="best-sellers">
+        <div class="container">
+            <h2>Eng Ko'p Sotilayotgan Mahsulotlar</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">💊</div>
+                    <h3>Paracetamol</h3>
+                    <p class="category">Ogs'izni qoldiruvchi dori</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (234 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">45,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">💉</div>
+                    <h3>Aspirin</h3>
+                    <p class="category">Yurakni himoya qiluvchi</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (198 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">38,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🌿</div>
+                    <h3>Vitamin C</h3>
+                    <p class="category">Immunitetni kuchaytiruvchi</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (421 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">52,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🧴</div>
+                    <h3>Antiseptik Dez Vosita</h3>
+                    <p class="category">Mikrob o'ldiruvchi</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (567 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">28,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">💊</div>
+                    <h3>Ibuprofen</h3>
+                    <p class="category">Yallig'lanishni kamaytiruvchi</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (345 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">41,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🌡️</div>
+                    <h3>Antibiotik Kursi</h3>
+                    <p class="category">Infeksiyaga qarshi</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (289 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">78,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">👁️</div>
+                    <h3>Ko'z Sharpasi</h3>
+                    <p class="category">Ko'zni qo'rqitish uchun</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (178 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">35,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🧘</div>
+                    <h3>Tincture Travobi</h3>
+                    <p class="category">Tabiiy rahatlantiruvchi</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (412 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">62,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🦷</div>
+                    <h3>Tish Sharpasi</h3>
+                    <p class="category">Tish sog'lig'i uchun</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (267 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">24,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">🏃</div>
+                    <h3>Multivitamin Kompleksi</h3>
+                    <p class="category">Umum salomatlik uchun</p>
+                    <div class="rating">⭐⭐⭐⭐⭐ (523 sharh)</div>
+                    <div class="product-price">
+                        <span class="price">95,000 so'm</span>
+                        <button class="btn-add">Savatchaga</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Foydalanuvchilar Qoldirgan Izohlari</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">AK</div>
+                        <div>
+                            <h4>Akmal Karimov</h4>
+                            <span class="rating-small">⭐⭐⭐⭐⭐</span>
+                        </div>
+                    </div>
+                    <p>"Ajoyib xizmat! Dorilar tez yetkazib berildi va har bir narsaga rag'batingan borib qaraldi. Juda mamnun qoldim!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">GG</div>
+                        <div>
+                            <h4>Gulnoza G'aniyeva</h4>
+                            <span class="rating-small">⭐⭐⭐⭐⭐</span>
+                        </div>
+                    </div>
+                    <p>"Dorixonaning eng yaxshi xizmati. Narxlari boshqa yerdan arzon va sifati juda yuqori. Har safar shu erdan olaman!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">LS</div>
+                        <div>
+                            <h4>Laylo Satibayeva</h4>
+                            <span class="rating-small">⭐⭐⭐⭐⭐</span>
+                        </div>
+                    </div>
+                    <p>"24/7 xizmat mavjud ekanini bilmasdi. Tungi soatlarda ham buyurtma berib, ertalab oldum. Rahmat!"</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">OA</div>
+                        <div>
+                            <h4>Oleg Abdullayev</h4>
+                            <span class="rating-small">⭐⭐⭐⭐⭐</span>
+                        </div>
+                    </div>
+                    <p>"Professional tashqi ko'rinishi va mukammal dorilar. Xizmat sifati o'ta yuqori. Hammaga tavsiya qilaman!"</p>
+                </div>
+            </div>
+            <div class="testimonials-dots">
+                <span class="dot active" onclick="currentTestimonial(0)"></span>
+                <span class="dot" onclick="currentTestimonial(1)"></span>
+                <span class="dot" onclick="currentTestimonial(2)"></span>
+                <span class="dot" onclick="currentTestimonial(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Bizni Topish</h2>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.3240381023987!2d69.2401!3d41.2995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc69a5f5f%3A0x5449ccc37970db8d!2sTashkent%2C%20Uzbekistan!5e0!3m2!1sen!2sus!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="contact-info">
+                <h3>Aloqa Ma'lumotlari</h3>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>📍 Manzil</h4>
+                        <p>Tashkent, Mirzo Ulug'bek ko'chasi, 10-uy</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>📞 Telefon</h4>
+                        <p>+998 (71) 200-12-34</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>⏰ Ish Vaqti</h4>
+                        <p>24/7 - Har kuni bo'yniga!</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>✉️ Email</h4>
+                        <p>info@medcare.uz</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MedCare Pharmacy</h3>
+                    <p>Sizning salomatligingiz - bizning vazifamiz</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Sahifalar</h4>
+                    <ul>
+                        <li><a href="index.html">Bosh Sahifa</a></li>
+                        <li><a href="about.html">Biz Haqida</a></li>
+                        <li><a href="contact.html">Aloqa</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Ijtimoiy Tarmoqlar</h4>
+                    <ul>
+                        <li><a href="#">Facebook</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Telegram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MedCare Pharmacy. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/search.js"></script>
+</body>
+</html>
